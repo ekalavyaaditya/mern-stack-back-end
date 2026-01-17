@@ -4,7 +4,7 @@ const auth = require("../middleware/authorization");
 const { check, validationResult } = require("express-validator");
 const { Storage } = require("@google-cloud/storage");
 const multer = require("multer");
-const Product = require("../moduels/product");
+const Product = require("../models/Product");
 const storage = new Storage({
   projectId: process.env.PROJECT_ID,
   keyFilename: process.env.GCLOUD_KEY_FILE,

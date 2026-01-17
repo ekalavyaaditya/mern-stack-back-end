@@ -2,9 +2,9 @@ const express = require("express");
 const router = express.Router();
 const { check, validationResult } = require("express-validator");
 const auth = require("../middleware/authorization");
-const Profile = require("../moduels/profile");
-const User = require("../moduels/User");
-const Product = require("../moduels/product");
+const Profile = require("../models/Profile");
+const User = require("../models/User");
+const Product = require("../models/Product");
 
 router.get("/:id", async (req, res) => {
   try {
