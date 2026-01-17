@@ -2,8 +2,8 @@ const express = require("express");
 const router = express.Router();
 const { isEmpty } = require("lodash");
 const auth = require("../middleware/authorization");
-const Product = require("../moduels/product");
-const Cart = require("../moduels/cart");
+const Product = require("../models/Product");
+const Cart = require("../models/Cart");
 
 router.get("/", auth, async (req, res) => {
   try {

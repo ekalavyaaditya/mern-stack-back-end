@@ -10,10 +10,10 @@ app.use(morgan("dev"));
 connectDB();
 
 app.use(express.json({ extended: false }));
-app.use("/api/users", require("./routes/userRoute"));
-app.use("/api/products", require("./routes/productRoute"));
+app.use("/api/users", require("./routes/user"));
+app.use("/api/products", require("./routes/product"));
 app.use("/api/auth", require("./routes/auth"));
-app.use("/api/profile", require("./routes/profileapi"));
+app.use("/api/profile", require("./routes/profile"));
 app.use("/api/cart", require("./routes/cart"));
 app.use("/api/payment", require("./routes/payment"));
 app.get("/", (req, res) => {
@@ -21,5 +21,5 @@ app.get("/", (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`serve is listing at port ${PORT}`)
+    console.log(`server is listening at port ${PORT}`)
 });

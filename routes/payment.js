@@ -2,7 +2,7 @@ const express = require('express');
 const Razorpay = require('razorpay');
 const cors = require('cors');
 const router = express();
-const Payment = require('../moduels/payment');
+const Payment = require('../models/Payment');
 
 router.use(cors()); // Enable CORS for the React frontend
 

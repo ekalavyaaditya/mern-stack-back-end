@@ -4,7 +4,7 @@ const { check, validationResult } = require("express-validator");
 const jwt = require('jsonwebtoken');
 const bcrypt = require('bcryptjs'); 
 const config = require("../config/keys");
-const User = require("../moduels/User")
+const User = require("../models/User")
 
 router.get("/", (req, res) => res.send("user route"));
 

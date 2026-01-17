@@ -3,15 +3,15 @@ const UserSchema = new mongoose.Schema({
 
     name: {
         type: String,
-        reqired: true,
+        required: true,
     },
     email:{
         type: String,
-        reqired: true,
+        required: true,
     },
     password:{
         type: String,
-        reqired: true,
+        required: true,
     },
     role:{
         type: String,
